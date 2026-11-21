@@ -2,9 +2,9 @@
 
 # Hello there, I'm Alexandre 👋🏻
 
-### Systems Programming
+### Systems Programming, Cloud & Security
 
-Exploring low-level programming, operating systems, compilers, memory management, and performance optimization.
+Building a strong foundation in operating systems, networks, and low-level programming to understand how secure cloud infrastructure works underneath.
 
 </div>
 
@@ -12,31 +12,31 @@ Exploring low-level programming, operating systems, compilers, memory management
 
 ## About
 
-I'm a Computer Engineering student focused on Systems Programming, with particular interests in operating systems, compilers, programming languages, memory-oriented design, and performance optimization.
+I'm a Computer Engineering student building a strong foundation in systems programming (operating systems, memory management, and performance) and applying it to cloud computing and security. I'm especially interested in how isolation, networking, and cryptography work underneath cloud infrastructure.
 
 ---
 
 ## Current Focus
 
 - Systems programming in C, C++, Rust, and Go
-- Operating systems and low-level architecture
-- Compilers and programming languages
-- Memory management and data structures
+- Operating systems, computer architecture, and computer networks
+- Cloud computing fundamentals and cloud architecture
+- Cryptography and network security
 - Performance analysis and optimization
-- Assembly and how code runs on the hardware
-- Command-line tools and developer tooling
+- Command-line and developer tooling
 
 ---
 
 ## Projects
 
-| Project     | Repository                                          | Status | Description                                                                    | Language     |
-|:------------|:----------------------------------------------------|:-------|:-------------------------------------------------------------------------------|:-------------|
-| **mkproj**  | [Public](https://github.com/avieira-dev/mkproj-cli) | Stable | Generate project structures from reusable templates.                           | **`Python`** |
-| **ctxgen**  | [Public](https://github.com/avieira-dev/ctxgen)     | Stable | Bundle source code into a single text file for documentation and AI workflows. | **`Python`** |
-| **dosh**    | [Public](https://github.com/avieira-dev/dosh)       | Active | A minimalist, lightweight terminal text editor focused on your needs.          | **`Go`**     |
-| **AtlasDS** | [Public](https://github.com/avieira-dev/atlas-ds)   | Active | Memory-oriented data structures library.                                       | **`C`**      |
-| **binconv** | [Public](https://github.com/avieira-dev/binconv)    | Active | Command-line utility for numeral system conversion.                            | **`C`**      |
+| Project      | Link                                                    | Status | Description                                                                    |
+|:-------------|:--------------------------------------------------------|:-------|:-------------------------------------------------------------------------------|
+| **mkproj**   | [mkproj-cli](https://github.com/avieira-dev/mkproj-cli) | Stable | Generate project structures from reusable templates.                           |
+| **ctxgen**   | [ctxgen](https://github.com/avieira-dev/ctxgen)         | Stable | Bundle source code into a single text file for documentation and AI workflows. |
+| **dosh**     | [dosh](https://github.com/avieira-dev/dosh)             | Active | A minimalist, lightweight terminal text editor focused on your needs.          |
+| **atlas-ds** | [atlas-ds](https://github.com/avieira-dev/atlas-ds)     | Active | Memory-oriented data structures library.                                       |
+| **binconv**  | [binconv](https://github.com/avieira-dev/binconv)       | Active | Command-line utility for numeral system conversion.                            |
+| **sysmon**   | [sysmon](https://github.com/avieira-dev/sysmon.git)     | Active | Linux system monitoring tool                                                   |
 
 ---
 
@@ -48,12 +48,12 @@ I'm a Computer Engineering student focused on Systems Programming, with particul
     <img src="assets/icons/language-c.svg" width="56" alt="C" title="C"/>
     <img src="assets/icons/cpp.svg" width="56" alt="C++" title="C++"/>
     <img src="assets/icons/rust.svg" width="56" alt="Rust" title="Rust"/>
+    <img src="assets/icons/go.svg" width="56" alt="Go" title="Go"/>
 </p>
 
-### General Purpose & Scripting
+### Scripting & Automation
 
 <p>
-    <img src="assets/icons/go.svg" width="56" alt="Go" title="Go"/>
     <img src="assets/icons/python.svg" width="56" alt="Python" title="Python"/>
 </p>
 
