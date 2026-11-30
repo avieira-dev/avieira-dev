@@ -2,9 +2,11 @@
 
 # Hello there, I'm Alexandre 👋🏻
 
-### Systems Programming, Cloud & Security
+### Systems Programming & Distributed Systems
 
-Building a strong foundation in operating systems, networks, and low-level programming to understand how secure cloud infrastructure works underneath.
+Operating Systems · Computer Networks · Cloud Infrastructure · Security
+
+Building a deep understanding of the systems, networks, and infrastructure that enable reliable, scalable, and secure distributed applications.
 
 </div>
 
@@ -12,18 +14,23 @@ Building a strong foundation in operating systems, networks, and low-level progr
 
 ## About
 
-I'm a Computer Engineering student building a strong foundation in systems programming (operating systems, memory management, and performance) and applying it to cloud computing and security. I'm especially interested in how isolation, networking, and cryptography work underneath cloud infrastructure.
+I'm a Computer Engineering student focused on understanding the foundations of computer systems and distributed architectures.
+
+My interests include systems programming, operating systems, computer networks, and cloud computing, with particular attention to communication, concurrency, resource management, and system reliability.
+
+I'm especially interested in understanding how distributed components communicate, coordinate, and operate across networked environments, as well as the architectural principles behind scalable and secure infrastructure.
 
 ---
 
 ## Current Focus
 
+- Distributed systems fundamentals and client-server architecture
+- Computer networks, TCP/IP, sockets, and network protocols
 - Systems programming in C, C++, Rust, and Go
-- Operating systems, computer architecture, and computer networks
-- Cloud computing fundamentals and cloud architecture
-- Cryptography and network security
+- Operating systems, concurrency, and process management
+- Cloud computing fundamentals and infrastructure architecture
+- Cryptography, network security, and system isolation
 - Performance analysis and optimization
-- Command-line and developer tooling
 
 ---
 
@@ -31,6 +38,7 @@ I'm a Computer Engineering student building a strong foundation in systems progr
 
 | Project      | Link                                                    | Status | Description                                                                    |
 |:-------------|:--------------------------------------------------------|:-------|:-------------------------------------------------------------------------------|
+| **netforge**   | [netforge](https://github.com/avieira-dev/netforge)     | Active | Hands-on networking project exploring network protocols, socket programming, and client-server communication. |
 | **mkproj**   | [mkproj-cli](https://github.com/avieira-dev/mkproj-cli) | Stable | Generate project structures from reusable templates.                           |
 | **ctxgen**   | [ctxgen](https://github.com/avieira-dev/ctxgen)         | Stable | Bundle source code into a single text file for documentation and AI workflows. |
 | **dosh**     | [dosh](https://github.com/avieira-dev/dosh)             | Active | A minimalist, lightweight terminal text editor focused on your needs.          |
@@ -84,9 +92,9 @@ I'm a Computer Engineering student building a strong foundation in systems progr
 
 ## Philosophy
 
-I believe in learning through experimentation, critical thinking, and a deep understanding of the problems I aim to solve.
+I believe in learning through experimentation, critical thinking, and a deep understanding of the systems I work with.
 
-I value strong fundamentals, analytical reasoning, and practical implementation, seeking to understand not only how things work, but also why they work, down to the machine level.
+I value strong fundamentals, analytical reasoning, and practical implementation. My goal is to understand not only how things work, but also why they work, from low-level system operations to distributed architectures.
 
 ---
 
