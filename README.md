@@ -38,13 +38,13 @@ I'm especially interested in understanding how distributed components communicat
 
 | Project      | Link                                                    | Status | Description                                                                    |
 |:-------------|:--------------------------------------------------------|:-------|:-------------------------------------------------------------------------------|
-| **netforge**   | [netforge](https://github.com/avieira-dev/netforge)     | Active | Hands-on networking project exploring network protocols, socket programming, and client-server communication. |
-| **mkproj**   | [mkproj-cli](https://github.com/avieira-dev/mkproj-cli) | Stable | Generate project structures from reusable templates.                           |
-| **ctxgen**   | [ctxgen](https://github.com/avieira-dev/ctxgen)         | Stable | Bundle source code into a single text file for documentation and AI workflows. |
-| **dosh**     | [dosh](https://github.com/avieira-dev/dosh)             | Active | A minimalist, lightweight terminal text editor focused on your needs.          |
-| **atlas-ds** | [atlas-ds](https://github.com/avieira-dev/atlas-ds)     | Active | Memory-oriented data structures library.                                       |
-| **binconv**  | [binconv](https://github.com/avieira-dev/binconv)       | Active | Command-line utility for numeral system conversion.                            |
-| **sysmon**   | [sysmon](https://github.com/avieira-dev/sysmon.git)     | Active | Linux system monitoring tool                                                   |
+| **netforge**   | [netforge](https://github.com/avieira-dev/netforge)   | Active | Network experimentation environment for studying protocols, socket programming, and client-server communication. |
+| **mkproj**   | [mkproj-cli](https://github.com/avieira-dev/mkproj-cli) | Stable | CLI tool for generating project structures from reusable templates. |
+| **ctxgen**   | [ctxgen](https://github.com/avieira-dev/ctxgen)         | Stable | Source code bundling tool that consolidates project files into a single text file for documentation and AI-assisted workflows. |
+| **dosh**     | [dosh](https://github.com/avieira-dev/dosh)             | Active | Minimalist terminal-based text editor focused on simplicity and efficient text editing. |
+| **atlas-ds** | [atlas-ds](https://github.com/avieira-dev/atlas-ds)     | Active | Data structures library focused on memory representation and management. |
+| **binconv**  | [binconv](https://github.com/avieira-dev/binconv)       | Active | CLI utility for converting values between numeral systems. |
+| **sysmon**   | [sysmon](https://github.com/avieira-dev/sysmon.git)     | Active | Linux system monitoring utility for collecting and analyzing system resource metrics. |
 
 ---
 
