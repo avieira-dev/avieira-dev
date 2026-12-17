@@ -4,9 +4,9 @@
 
 ### Systems Programming & Distributed Systems
 
-Operating Systems · Computer Networks · Cloud Infrastructure · Security
+Operating Systems · Computer Networks · Cryptography · Cloud Infrastructure
 
-Building a deep understanding of the systems, networks, and infrastructure that enable reliable, scalable, and secure distributed applications.
+Exploring the foundations of computer systems and distributed architectures, with a focus on reliability, security, and performance.
 
 </div>
 
@@ -14,41 +14,38 @@ Building a deep understanding of the systems, networks, and infrastructure that 
 
 ## About
 
-I'm a Computer Engineering student focused on understanding the foundations of computer systems and distributed architectures.
+I'm a Computer Engineering student interested in understanding how computer systems work, from low-level operations to distributed architectures.
 
-My interests include systems programming, operating systems, computer networks, and cloud computing, with particular attention to communication, concurrency, resource management, and system reliability.
-
-I'm especially interested in understanding how distributed components communicate, coordinate, and operate across networked environments, as well as the architectural principles behind scalable and secure infrastructure.
+My primary interests are systems programming and distributed systems, with particular attention to computer networks, cryptography, operating systems, concurrency, and resource management. I value strong fundamentals, analytical reasoning, and learning through experimentation and practical implementation.
 
 ---
 
-## Current Focus
+## Areas of Interest
 
-- Distributed systems fundamentals and client-server architecture
-- Computer networks, TCP/IP, sockets, and network protocols
-- Systems programming in C, C++, Rust, and Go
-- Operating systems, concurrency, and process management
-- Cloud computing fundamentals and infrastructure architecture
-- Cryptography, network security, and system isolation
-- Performance analysis and optimization
+- **Systems Programming:** Memory management, process management, concurrency, and low-level programming.
+- **Distributed Systems:** Client-server architecture, communication, coordination, and system reliability.
+- **Computer Networks:** TCP/IP, sockets, network protocols, and network architecture.
+- **Cryptography & Security:** Cryptographic principles, network security, and system isolation.
+- **Operating Systems:** System architecture, resource management, and process scheduling.
+- **Cloud Infrastructure:** Virtualization, infrastructure architecture, and distributed computing.
 
 ---
 
 ## Projects
 
-| Project      | Link                                                    | Status | Description                                                                    |
-|:-------------|:--------------------------------------------------------|:-------|:-------------------------------------------------------------------------------|
-| **netforge**   | [netforge](https://github.com/avieira-dev/netforge)   | Active | Network experimentation environment for studying protocols, socket programming, and client-server communication. |
-| **mkproj**   | [mkproj-cli](https://github.com/avieira-dev/mkproj-cli) | Stable | CLI tool for generating project structures from reusable templates. |
-| **ctxgen**   | [ctxgen](https://github.com/avieira-dev/ctxgen)         | Stable | Source code bundling tool that consolidates project files into a single text file for documentation and AI-assisted workflows. |
-| **dosh**     | [dosh](https://github.com/avieira-dev/dosh)             | Active | Minimalist terminal-based text editor focused on simplicity and efficient text editing. |
-| **atlas-ds** | [atlas-ds](https://github.com/avieira-dev/atlas-ds)     | Active | Data structures library focused on memory representation and management. |
-| **binconv**  | [binconv](https://github.com/avieira-dev/binconv)       | Active | CLI utility for converting values between numeral systems. |
-| **sysmon**   | [sysmon](https://github.com/avieira-dev/sysmon.git)     | Active | Linux system monitoring utility for collecting and analyzing system resource metrics. |
+| Project | Link | Status | Description |
+|:--------|:----|:-------|:------------|
+| **netforge** | [netforge](https://github.com/avieira-dev/netforge) | Active | Network experimentation environment for studying protocols, socket programming, and client-server communication. |
+| **sysmon** | [sysmon](https://github.com/avieira-dev/sysmon) | Active | Linux system monitoring utility for collecting and analyzing system resource metrics. |
+| **atlas-ds** | [atlas-ds](https://github.com/avieira-dev/atlas-ds) | Active | Data structures library focused on memory representation and management. |
+| **dosh** | [dosh](https://github.com/avieira-dev/dosh) | Active | Minimalist terminal-based text editor focused on simplicity and efficient text editing. |
+| **mkproj** | [mkproj-cli](https://github.com/avieira-dev/mkproj-cli) | Stable | CLI tool for generating project structures from reusable templates. |
+| **ctxgen** | [ctxgen](https://github.com/avieira-dev/ctxgen) | Stable | Source code bundling tool that consolidates project files into a single text file for documentation and AI-assisted workflows. |
+| **binconv** | [binconv](https://github.com/avieira-dev/binconv) | Active | CLI utility for converting values between numeral systems. |
 
 ---
 
-## Tech Stack
+## Technologies
 
 ### Systems Programming
 
@@ -87,14 +84,6 @@ I'm especially interested in understanding how distributed components communicat
 <p>
     <img src="assets/icons/asm.svg" width="56" alt="Assembly" title="Assembly"/>
 </p>
-
----
-
-## Philosophy
-
-I believe in learning through experimentation, critical thinking, and a deep understanding of the systems I work with.
-
-I value strong fundamentals, analytical reasoning, and practical implementation. My goal is to understand not only how things work, but also why they work, from low-level system operations to distributed architectures.
 
 ---
 
